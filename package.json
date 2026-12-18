@@ -1,0 +1,10 @@
+{
+  "name": "unit-price",
+  "version": "1.0.0",
+  "description": "وب‌اپ ساده مقایسه قیمت واحد کالاها هنگام خرید (بدون سرور)",
+  "private": true,
+  "scripts": {
+    "test": "node test.js",
+    "start": "python3 -m http.server 8080"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قیمت واحد</title>
+  <meta name="description" content="مقایسه سریع قیمت واحد کالاها هنگام خرید: کدام بسته واقعاً ارزان‌تر است؟">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>قیمت واحد</h1>
+      <p>کدام بسته واقعاً ارزان‌تر است؟ قیمت و مقدار را وارد کن تا قیمت هر کیلو، لیتر یا عدد را کنار هم ببینی.</p>
+    </header>
+
+    <section id="items" aria-label="کالاها"></section>
+
+    <div class="actions">
+      <button id="add" type="button">+ افزودن کالا</button>
+      <button id="sample" type="button" class="ghost">نمونه</button>
+      <button id="clear" type="button" class="ghost">پاک کردن همه</button>
+    </div>
+
+    <section id="results" aria-live="polite"></section>
+
+    <footer>همه‌چیز روی دستگاه خودت می‌ماند؛ هیچ داده‌ای به سرور ارسال نمی‌شود.</footer>
+  </main>
+
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
